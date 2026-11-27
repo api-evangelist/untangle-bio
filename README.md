@@ -1,4 +1,4 @@
-# untangle-bio
+# untangle.bio
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-untangle-bio is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://untangle.bio/
+Untangle.bio provides an AI‑native bioprocess simulation platform that lets biotech engineers design, cost, and optimize downstream purification routes directly in the browser. Users can define products and feeds, generate hundreds of possible process flows, filter them through mass‑energy balances, and rank the viable options by capital expense, operating cost, yield, and purity. The platform also offers detailed reporting, export of flowsheets, and integration via an MCP connector for custom AI workflows.
+
+**Areas:** Company
+
+## untangle.bio on APIs.io
+
+Everything profiled for untangle.bio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/untangle-bio/](https://apis.io/providers/untangle-bio/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [untangle.bio Analyze Monte Carlo API](https://apis.io/apis/untangle-bio/untangle-bio-analyze-monte-carlo-api/) — The Analyze Monte Carlo API from untangle.bio, for analyze monte carlo.
+- [untangle.bio Analyze Sensitivity API](https://apis.io/apis/untangle-bio/untangle-bio-analyze-sensitivity-api/) — The Analyze Sensitivity API from untangle.bio, for analyze sensitivity.
+- [untangle.bio Engine Version API](https://apis.io/apis/untangle-bio/untangle-bio-engine-version-api/) — The Engine Version API from untangle.bio, for engine version.
+- [untangle.bio Generate Processes Evolutionary API](https://apis.io/apis/untangle-bio/untangle-bio-generate-processes-evolutionary-api/) — The Generate Processes Evolutionary API from untangle.bio, for generate processes evolutionary.
+- [untangle.bio Goal Preflight API](https://apis.io/apis/untangle-bio/untangle-bio-goal-preflight-api/) — The Goal Preflight API from untangle.bio, for goal preflight.
+- [untangle.bio Goal Seek API](https://apis.io/apis/untangle-bio/untangle-bio-goal-seek-api/) — The Goal Seek API from untangle.bio, for goal seek.
+- [untangle.bio Mixtures API](https://apis.io/apis/untangle-bio/untangle-bio-mixtures-api/) — The Mixtures API from untangle.bio, for mixtures.
+- [untangle.bio Molecules API](https://apis.io/apis/untangle-bio/untangle-bio-molecules-api/) — The Molecules API from untangle.bio, for molecules.
+- [untangle.bio Optimization Objectives API](https://apis.io/apis/untangle-bio/untangle-bio-optimization-objectives-api/) — The Optimization Objectives API from untangle.bio, for optimization objectives.
+- [untangle.bio Optimize Flowsheet API](https://apis.io/apis/untangle-bio/untangle-bio-optimize-flowsheet-api/) — The Optimize Flowsheet API from untangle.bio, for optimize flowsheet.
+- [untangle.bio Organisms API](https://apis.io/apis/untangle-bio/untangle-bio-organisms-api/) — The Organisms API from untangle.bio, for organisms.
+- [untangle.bio Reaction Templates API](https://apis.io/apis/untangle-bio/untangle-bio-reaction-templates-api/) — The Reaction Templates API from untangle.bio, for reaction templates.
+- [untangle.bio Simulate Fermentation API](https://apis.io/apis/untangle-bio/untangle-bio-simulate-fermentation-api/) — The Simulate Fermentation API from untangle.bio, for simulate fermentation.
+- [untangle.bio Simulate Separation API](https://apis.io/apis/untangle-bio/untangle-bio-simulate-separation-api/) — The Simulate Separation API from untangle.bio, for simulate separation.
+- [untangle.bio Tea API](https://apis.io/apis/untangle-bio/untangle-bio-tea-api/) — The Tea API from untangle.bio, for tea.
+- [untangle.bio Unit Operations API](https://apis.io/apis/untangle-bio/untangle-bio-unit-operations-api/) — The Unit Operations API from untangle.bio, for unit operations.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [untangle.bio Agentic Access](https://apis.io/agentic-access/untangle-bio/untangle-bio-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EvolutionaryGenerateBody](https://apis.io/schemas/untangle-bio/untangle-bio-evolutionary-generate-body/)
+- [GoalSeekBody](https://apis.io/schemas/untangle-bio/untangle-bio-goal-seek-body/)
+- [MonteCarloBody](https://apis.io/schemas/untangle-bio/untangle-bio-monte-carlo-body/)
+- [OptimizeFlowsheetBody](https://apis.io/schemas/untangle-bio/untangle-bio-optimize-flowsheet-body/)
+- [SensitivityBody](https://apis.io/schemas/untangle-bio/untangle-bio-sensitivity-body/)
+- [TEABody](https://apis.io/schemas/untangle-bio/untangle-bio-teabody/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Untangle Bio Context](https://apis.io/jsonld/untangle-bio/untangle-bio-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [untangle.bio API Rules](https://apis.io/rules/untangle-bio/untangle-bio-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [untangle.bio Authentication](https://apis.io/security/untangle-bio/untangle-bio-authentication/)
+- [untangle.bio Domain Security](https://apis.io/security/untangle-bio/untangle-bio-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [untangle.bio Plans Pricing](https://apis.io/plans/untangle-bio/untangle-bio-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://untangle.bio/)
+- [Documentation](https://untangle.bio/docs.html)
+- [Pricing](https://untangle.bio/pricing)
+- [Blog](https://untangle.bio/blog)
+- [Terms of service](https://untangle.bio/terms.html)
+- [Privacy policy](https://untangle.bio/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 50.1** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 69.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 35.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/untangle-bio/](https://apis.io/providers/untangle-bio/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for untangle.bio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/untangle-bio/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
